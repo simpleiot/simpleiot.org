@@ -7,10 +7,10 @@
     <div class="hero__eyebrow">Open source IoT platform</div>
     <h1>Enabling <em class="hero-emphasis">rich real-time interaction</em> with remote devices</h1>
     <p class="hero__lede">
-      Simple IoT lets you add remote sensor data, telemetry, configuration, and
-      device management to your product. One binary runs in the cloud and on
-      your edge devices, keeping configuration, state, and history synchronized in both
-      directions, even over slow or intermittent connections.
+      The simple way to build connected, complex edge systems. One binary runs
+      in the cloud and on your edge devices, keeping configuration, state, and
+      history synchronized in both directions. Easy to extend and scale as your
+      product needs change and grow.
     </p>
     <div class="hero__cta">
       <a href="#get-started" class="btn btn--primary">Get started →</a>
@@ -25,7 +25,7 @@
       <div class="section-head__eyebrow">What you get</div>
       <h2>A complete platform in a single binary.</h2>
       <p class="section-head__lede">
-        Simple IoT grew out of shipping real connected products. Everything
+        Simple IoT grew out of shipping real Industrial IoT products. Everything
         below is included in one self-contained application with no external
         dependencies, so a single engineer can build and deploy a custom IoT
         system.
@@ -35,46 +35,65 @@
     <div class="cards">
       <div class="card">
         <div class="card__icon">01 / Sync</div>
-        <h3>Data that flows both ways</h3>
-        <p>Configuration and state can change at the edge or in the cloud. Simple IoT
-          merges the changes efficiently and keeps every instance in agreement, so
-          you are never reconciling two sources of truth by hand.</p>
+        <h3>Painless sync in both directions</h3>
+        <p>Write points, watch the nodes you are interested in, and Simple IoT does
+          the rest. Configuration and state can change at the edge or in the cloud,
+          and every instance stays in agreement.</p>
       </div>
       <div class="card">
-        <div class="card__icon">02 / UI</div>
+        <div class="card__icon">02 / Offline</div>
+        <h3>Keeps working offline</h3>
+        <p>Every instance writes to a local store first. Sensor readings,
+          configuration changes, and history are queued while the link is down and
+          delivered in order once it comes back.</p>
+      </div>
+      <div class="card">
+        <div class="card__icon">03 / UI</div>
         <h3>A user facing portal</h3>
-        <p>A web UI for viewing live values and editing configuration, with users,
-          groups, and permissions built in. Give customers access to their own
-          devices without building a portal from scratch.</p>
+        <p>A web UI for viewing and editing configuration, with users, groups, and
+          permissions built in. Give customers access to their own devices without
+          building a portal from scratch.</p>
       </div>
       <div class="card">
-        <div class="card__icon">03 / Rules</div>
-        <h3>Rules and notifications</h3>
-        <p>A rules engine runs on every instance, in the cloud or on the gateway.
-          Trigger notifications through Twilio or email, or write points back into
-          the system to control equipment.</p>
+        <div class="card__icon">04 / Dashboards</div>
+        <h3>Beautiful dashboards</h3>
+        <p>Build dashboards from custom SVG widgets that are easy to generate with
+          AI. Describe the gauge, diagram, or panel you want and drop it in.</p>
       </div>
       <div class="card">
-        <div class="card__icon">04 / I/O</div>
-        <h3>Industrial protocols included</h3>
-        <p>Modbus client and server, CAN bus, 1-Wire, GPS, USB and serial devices,
-          Particle.io, and Shelly. Connect to the hardware already in the field
-          instead of writing another integration layer.</p>
+        <div class="card__icon">05 / Rules</div>
+        <h3>Rules on any data</h3>
+        <p>A rules engine runs on any instance, in the cloud or at the edge, and can
+          trigger on any data, configuration or telemetry. Send notifications or
+          write points back into the system to control equipment.</p>
       </div>
       <div class="card">
-        <div class="card__icon">05 / Extend</div>
+        <div class="card__icon">06 / I/O</div>
+        <h3>Industrial I/O included</h3>
+        <p>Modbus, CAN, 1-Wire, MQTT, Shelly, Linux GPIO and IIO, GPS, and more on
+          the way. Connect to the hardware already in the field instead of writing
+          another integration layer.</p>
+      </div>
+      <div class="card">
+        <div class="card__icon">07 / Integrate</div>
+        <h3>Works with your services</h3>
+        <p>Forward history to VictoriaMetrics for long term trends, and send SMS
+          notifications through Twilio.</p>
+      </div>
+      <div class="card">
+        <div class="card__icon">08 / Extend</div>
         <h3>Extend it in any language</h3>
-        <p>Every instance speaks NATS. Add a Python script, a C++ machine learning
-          process, or a Go service alongside Simple IoT and give it full access to
-          configuration and state.</p>
+        <p>Every instance speaks NATS. Add a
+          <a href="{{ config.extra.docs_url }}/python/index.html" target="_blank" rel="noopener">Python
+            script</a>, a C++ machine learning process, or a Go service alongside
+          Simple IoT and give it full access to configuration and state.</p>
       </div>
       <div class="card">
-        <div class="card__icon">06 / Store</div>
+        <div class="card__icon">09 / Store</div>
         <h3>Storage built in, no database to run</h3>
         <p>Instances, users, groups, rules, and configuration live in a flexible
           graph, persisted by the NATS JetStream server embedded in the same
-          binary. Forward history to VictoriaMetrics or InfluxDB when you want
-          long term trends and dashboards.</p>
+          binary.</p>
       </div>
     </div>
   </div>
@@ -155,7 +174,9 @@
       <div class="card">
         <div class="card__icon">02</div>
         <h3>Nodes and points</h3>
-        <p>Everything is described with two simple types. Points carry the metadata
+        <p>Everything is described with two
+          <a href="{{ config.extra.docs_url }}/docs/ref/data.html" target="_blank" rel="noopener">simple
+            types</a>. Points carry the metadata
           needed to merge changes from any instance without conflict.</p>
       </div>
       <div class="card">

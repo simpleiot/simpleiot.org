@@ -1,6 +1,6 @@
 base_url = "https://simpleiot.org"
 title = "Simple IoT"
-description = "Add remote sensor data, telemetry, configuration, and device management to your product. One application runs in the cloud and at the edge, synchronizing data in both directions."
+description = "Enabling rich real-time interaction with remote devices. The simple way to build connected, complex edge systems: one application runs in the cloud and at the edge, synchronizing data in both directions."
 default_language = "en"
 compile_sass = true
 build_search_index = false
@@ -27,7 +27,7 @@ releases_url = "https://github.com/simpleiot/simpleiot/releases"
 docs_url = "https://docs.simpleiot.org"
 forum_url = "https://community.tmpdir.org/c/simple-iot/5"
 youtube_url = "https://www.youtube.com/@simple-iot"
-newsletter_url = "https://tmpdir.ck.page/196d1fb480"
+newsletter_url = "https://bec-systems.com/newsletter/"
 # POST target of the Kit form embedded via tmpdir.kit.com/e672f4de81/index.js
 newsletter_form_action = "https://app.kit.com/forms/9800364/subscriptions"
 godoc_url = "https://pkg.go.dev/github.com/simpleiot/simpleiot"
