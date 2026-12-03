@@ -56,6 +56,11 @@ Standard Zola layout; the non-obvious parts:
 - **Blog**: `content/blog/`, filenames prefixed `YYYY-MM-DD-slug.md`, TOML
   frontmatter with `date` and `[taxonomies] tags`. The `tags` taxonomy and the
   blog section both generate Atom feeds.
+- **Images in posts use absolute URLs**
+  (`https://simpleiot.org/images/blog/...`), never `/images/...`. Posts are
+  sent by email from the Atom feed, and email clients do not resolve relative
+  links. `siot_web_deploy` runs `siot_web_audit_images` and refuses to deploy
+  if a post has a relative image link.
 - **Queued posts**: `content-wip/` holds finished posts scheduled for future
   dates. Zola only scans `content/`, so nothing there builds or reaches the Atom
   feed. Publishing a post means moving its file into `content/blog/` on (or

@@ -34,6 +34,8 @@ them on a grid. A phone shows everything in a usable column, and a large screen
 shows it all at once. The demo also includes a server dashboard that shows CPU,
 memory, storage, and other host metrics.
 
+![The demo's Overview dashboard: a grid of four canvases for the supply pump, storage tank, heating loop, and alarms, each with switches, gauges, and process mimics](https://simpleiot.org/images/blog/dashboard-overview.png)
+
 The web UI now has two views: the traditional node tree, and a Dashboards tab
 that lists every dashboard you can reach. Set a home dashboard on your user
 node, and that is what you see when you sign in.

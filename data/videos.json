@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "id": "nr9swaWLc68",
+      "title": "Simple IoT Custom Widgets",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "5WxccstXRwM",
+      "title": "Simple IoT Dashboard Demo",
+      "date": "2026-11-04"
+    },
+    {
       "id": "nTNtVRTNRHQ",
       "title": "How Simple IoT scales to large data sets in the UI",
       "date": "2026-10-30"

@@ -16,7 +16,7 @@ instantly and configuration changes take effect right away.
 In the demo below, we have SIOT running on a Raspberry Pi 5 connected to another
 SIOT instance running on a cloud server.
 
-![Demo setup: a Raspberry Pi 5 with a push button and LED syncs to the siot3 server, and a browser connects to both over NATS WebSocket](/images/blog/realtime-edge-to-browser-setup.svg)
+![Demo setup: a Raspberry Pi 5 with a push button and LED syncs to the siot3 server, and a browser connects to both over NATS WebSocket](https://simpleiot.org/images/blog/realtime-edge-to-browser-setup.svg)
 
 The [video demo](https://youtu.be/lqM4MPVNHsc) walks through how this works.
 
